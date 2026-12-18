@@ -1,4 +1,4 @@
-FROM php:8.2.35-apache-bookworm
+FROM php:8.2.37-apache-bookworm
 
 ENV ACCEPT_EULA=Y
 
